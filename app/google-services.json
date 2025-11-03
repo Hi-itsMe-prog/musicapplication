@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "62430807722",
+    "project_id": "musicapplication-7ae2d",
+    "storage_bucket": "musicapplication-7ae2d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:62430807722:android:b8c6a010ec6adb211072d3",
+        "android_client_info": {
+          "package_name": "com.example.musicapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsUcu-L-pDIglJQjiH4g55q4o_bdxTYuw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
