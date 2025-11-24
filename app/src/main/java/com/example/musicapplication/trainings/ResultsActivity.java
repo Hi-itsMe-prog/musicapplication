@@ -1,16 +1,18 @@
-package com.example.musicapplication;
+package com.example.musicapplication.trainings;
 
 import android.content.Intent;
 import android.os.Bundle;
 import android.widget.Button;
-import android.widget.ImageButton;
 import android.widget.TextView;
 import androidx.appcompat.app.AppCompatActivity;
+
+import com.example.musicapplication.MainActivity;
+import com.example.musicapplication.R;
 
 public class ResultsActivity extends AppCompatActivity {
 
     private TextView tvScore, tvPercentage, tvResultMessage, tvMistakes, tvCorrectAnswers;
-    private Button btnRestart, btnMainMenu;
+    private Button btnMainMenu;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -28,12 +30,10 @@ public class ResultsActivity extends AppCompatActivity {
         tvResultMessage = findViewById(R.id.tvResultMessage);
         tvMistakes = findViewById(R.id.tvMistakes);
         tvCorrectAnswers = findViewById(R.id.tvCorrectAnswers);
-        btnRestart = findViewById(R.id.btnRestart);
         btnMainMenu = findViewById(R.id.btnMainMenu);
     }
 
     private void setupClickListeners() {
-        btnRestart.setOnClickListener(v -> BackToExercise());
         btnMainMenu.setOnClickListener(v -> returnToMainMenu());
     }
 
@@ -72,27 +72,9 @@ public class ResultsActivity extends AppCompatActivity {
         tvResultMessage.setText(message);
     }
 
-    private void BackToExercise() {
-        Intent intent = getIntent();
-        Intent newIntent = new Intent(this, MainActivity.class);
-        newIntent.putExtra("exercise_type", intent.getStringExtra("exercise_type"));
-        newIntent.putExtra("exercise_name", getExerciseName(intent.getStringExtra("exercise_type")));
-        startActivity(newIntent);
-        finish();
-    }
-
     private void returnToMainMenu() {
         Intent intent = new Intent(this, MainActivity.class);
         startActivity(intent);
         finish();
-    }
-
-    private String getExerciseName(String exerciseType) {
-        switch (exerciseType) {
-            case "intervals": return "Интервалы";
-            case "chords": return "Аккорды";
-            case "scales": return "Гаммы";
-            default: return "Упражнение";
-        }
     }
 }

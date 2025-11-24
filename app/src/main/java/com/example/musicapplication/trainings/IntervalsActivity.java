@@ -1,6 +1,9 @@
-package com.example.musicapplication;
+package com.example.musicapplication.trainings;
 
 import android.os.Bundle;
+
+import com.example.musicapplication.R;
+
 import java.util.*;
 
 public class IntervalsActivity extends BaseTrainingActivity {

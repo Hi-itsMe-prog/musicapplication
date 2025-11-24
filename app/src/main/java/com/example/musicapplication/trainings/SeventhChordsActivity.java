@@ -1,6 +1,9 @@
-package com.example.musicapplication;
+package com.example.musicapplication.trainings;
 
 import android.os.Bundle;
+
+import com.example.musicapplication.R;
+
 import java.util.*;
 
 public class SeventhChordsActivity extends BaseTrainingActivity {
@@ -219,12 +222,5 @@ public class SeventhChordsActivity extends BaseTrainingActivity {
             this.notes = notes;
             this.bassNote = bassNote;
         }
-    }
-
-    // Старый метод для обратной совместимости
-    @Override
-    protected String[] getChordNotesWithCorrectVoicing(String rootNote, String chordType) {
-        // Для простоты используем только основное положение
-        return getSeventhChordRootPosition(rootNote, "major7");
     }
 }

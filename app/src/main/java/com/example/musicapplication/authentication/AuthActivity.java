@@ -1,4 +1,4 @@
-package com.example.musicapplication;
+package com.example.musicapplication.authentication;
 
 import android.content.Intent;
 import android.os.Bundle;
@@ -9,8 +9,11 @@ import android.widget.Button;
 import android.widget.EditText;
 import android.widget.TextView;
 import android.widget.Toast;
+
 import androidx.appcompat.app.AppCompatActivity;
 
+import com.example.musicapplication.MainActivity;
+import com.example.musicapplication.R;
 import com.google.android.material.textfield.TextInputLayout;
 import com.google.firebase.auth.FirebaseAuth;
 import com.google.firebase.auth.FirebaseUser;
@@ -196,9 +199,8 @@ public class AuthActivity extends AppCompatActivity {
                         FirebaseUser firebaseUser = mAuth.getCurrentUser();
                         if (firebaseUser != null) {
                             Log.d("AUTH", "✅ Регистрация в Firebase успешна: " + firebaseUser.getUid());
-
-
                             createUserInFirestore(firebaseUser.getUid(), email, username);
+                            loginUser(email, password);
                         }
                     } else {
                         Log.e("AUTH", "❌ Ошибка регистрации: " + task.getException().getMessage());
@@ -222,7 +224,6 @@ public class AuthActivity extends AppCompatActivity {
                 .addOnSuccessListener(aVoid -> {
                     Log.d("AUTH", "Пользователь создан в Firestore: " + username);
 
-                    // АВТОМАТИЧЕСКИ ВХОДИМ В СИСТЕМУ
                     // 1. Сохраняем сессию
                     sessionManager.createLoginSession(userId, email);
                     Log.d("AUTH", "Сессия сохранена");
@@ -233,6 +234,7 @@ public class AuthActivity extends AppCompatActivity {
                 })
                 .addOnFailureListener(e -> {
                     Log.e("AUTH", "Ошибка создания пользователя в Firestore: " + e.getMessage());
+
                     // Даже если ошибка с Firestore, все равно входим в аккаунт
                     Toast.makeText(AuthActivity.this, "Профиль создан, но возникла ошибка с данными", Toast.LENGTH_SHORT).show();
 

@@ -38,7 +38,6 @@
                     app:tint="#3F51B5" />
 
                 <TextView
-                    android:id="@+id/tvExerciseTitle"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
@@ -71,7 +70,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:gravity="center"
-                    android:text="Постройте малую терцию от ноты Ля вверх"
+                    android:text="Постройтемалый мажорный септаккорд от Ля"
                     android:textSize="18sp"
                     android:textStyle="bold"
                     android:textColor="#333333"
@@ -99,7 +98,7 @@
             app:cardElevation="2dp"
             app:cardBackgroundColor="@android:color/white">
 
-            <com.example.musicapplication.PianoKeyboardView
+            <com.example.musicapplication.pianodata.PianoKeyboardView
                 android:id="@+id/pianoKeyboard"
                 android:layout_width="match_parent"
                 android:layout_height="200dp"

@@ -1,4 +1,4 @@
-package com.example.musicapplication;
+package com.example.musicapplication.trainings;
 
 import android.content.Intent;
 import android.os.Bundle;
@@ -7,6 +7,11 @@ import android.widget.ImageButton;
 import android.widget.TextView;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.content.ContextCompat;
+
+import com.example.musicapplication.MainActivity;
+import com.example.musicapplication.pianodata.PianoKeyboardView;
+import com.example.musicapplication.R;
+
 import java.util.*;
 
 public abstract class BaseTrainingActivity extends AppCompatActivity
@@ -40,10 +45,6 @@ public abstract class BaseTrainingActivity extends AppCompatActivity
             this.correctNotes = correctNotes;
             this.correctNoteIndexes = correctNoteIndexes;
         }
-    }
-    protected String[] getChordNotesWithCorrectVoicing(String rootNote, String chordType) {
-        // Этот метод будет переопределяться в дочерних классах
-        return new String[]{rootNote};
     }
 
     protected int getNoteIndexOnKeyboard(String noteName) {
@@ -88,9 +89,8 @@ public abstract class BaseTrainingActivity extends AppCompatActivity
         showNextQuestion();
     }
 
-    // ОБЩИЕ МЕТОДЫ ДЛЯ ВСЕХ АКТИВНОСТЕЙ
     protected void findViews() {
-        tvExerciseTitle = findViewById(R.id.tvExerciseTitle);
+
         tvQuestion = findViewById(R.id.tvQuestion);
         tvSelectedNotes = findViewById(R.id.tvSelectedNotes);
         tvProgress = findViewById(R.id.tvProgress);

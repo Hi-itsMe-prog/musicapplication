@@ -72,119 +72,9 @@
             android:layout_marginBottom="20dp"
             app:cardCornerRadius="12dp"
             app:cardElevation="2dp"
-            app:cardBackgroundColor="@android:color/white">
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="20dp">
-
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="Общий прогресс"
-                    android:textSize="16sp"
-                    android:textStyle="bold"
-                    android:textColor="#3F51B5"
-                    android:layout_marginBottom="12dp" />
-
-                <TextView
-                    android:id="@+id/tvProgress"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="45%"
-                    android:textSize="14sp"
-                    android:gravity="center"
-                    android:textColor="#3F51B5"
-                    android:textStyle="bold" />
-
-            </LinearLayout>
-
-        </com.google.android.material.card.MaterialCardView>
+            app:cardBackgroundColor="@android:color/white"/>
 
         <!-- Статистика -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:layout_marginBottom="24dp">
-
-            <!-- Упражнения -->
-            <com.google.android.material.card.MaterialCardView
-                android:layout_width="0dp"
-                android:layout_height="100dp"
-                android:layout_weight="1"
-                android:layout_marginEnd="8dp"
-                app:cardCornerRadius="12dp"
-                app:cardElevation="2dp"
-                app:cardBackgroundColor="@android:color/white">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent"
-                    android:orientation="vertical"
-                    android:gravity="center"
-                    android:padding="16dp">
-
-                    <TextView
-                        android:id="@+id/tvTotalExercises"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="27"
-                        android:textSize="24sp"
-                        android:textStyle="bold"
-                        android:textColor="#3F51B5" />
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="упражнений"
-                        android:textSize="12sp"
-                        android:textColor="#666666" />
-
-                </LinearLayout>
-
-            </com.google.android.material.card.MaterialCardView>
-
-            <!-- Точность -->
-            <com.google.android.material.card.MaterialCardView
-                android:layout_width="0dp"
-                android:layout_height="100dp"
-                android:layout_weight="1"
-                android:layout_marginStart="8dp"
-                app:cardCornerRadius="12dp"
-                app:cardElevation="2dp"
-                app:cardBackgroundColor="@android:color/white">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent"
-                    android:orientation="vertical"
-                    android:gravity="center"
-                    android:padding="16dp">
-
-                    <TextView
-                        android:id="@+id/tvAccuracy"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="78%"
-                        android:textSize="24sp"
-                        android:textStyle="bold"
-                        android:textColor="#4CAF50" />
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="точность"
-                        android:textSize="12sp"
-                        android:textColor="#666666" />
-
-                </LinearLayout>
-
-            </com.google.android.material.card.MaterialCardView>
-
-        </LinearLayout>
 
         <!-- Основные карточки -->
         <TextView
@@ -196,31 +86,34 @@
             android:textColor="#3F51B5"
             android:layout_marginBottom="12dp" />
 
-        <com.example.musicapplication.CustomButt1
+        <com.example.musicapplication.buttons.CustomButton1
             android:id="@+id/cardIntervals"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="12dp"
-            app:icon="@android:drawable/ic_btn_speak_now"
+            android:layout_marginBottom="4dp"
+            app:icon="@android:drawable/ic_menu_agenda"
             app:title="Интервалы"
             app:iconTint="#3F51B5" />
 
-        <com.example.musicapplication.CustomButt1
+        <com.example.musicapplication.buttons.CustomButton1
             android:id="@+id/cardTriads"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp"
             app:icon="@android:drawable/ic_menu_agenda"
             app:title="Трезвучия"
             app:iconTint="#3F51B5" />
 
-        <com.example.musicapplication.CustomButt1
+        <com.example.musicapplication.buttons.CustomButton1
             android:id="@+id/cardSeventhChords"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp"
             app:icon="@android:drawable/ic_menu_agenda"
             app:title="Септаккорды"
             app:iconTint="#3F51B5" />
-        <com.example.musicapplication.CustomButt1
+
+        <com.example.musicapplication.buttons.CustomButton1
             android:id="@+id/cardNinthChords"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"

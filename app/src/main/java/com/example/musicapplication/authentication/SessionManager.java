@@ -1,4 +1,4 @@
-package com.example.musicapplication;
+package com.example.musicapplication.authentication;
 
 import android.content.Context;
 import android.content.SharedPreferences;

@@ -1,4 +1,4 @@
-package com.example.musicapplication;
+package com.example.musicapplication.pianodata;
 
 import android.content.Context;
 import android.graphics.Canvas;

@@ -9,6 +9,15 @@ import android.widget.TextView;
 import androidx.annotation.Nullable;
 import androidx.appcompat.app.AppCompatActivity;
 
+import com.example.musicapplication.authentication.AuthActivity;
+import com.example.musicapplication.authentication.ProfileActivity;
+import com.example.musicapplication.authentication.SessionManager;
+import com.example.musicapplication.authentication.User;
+import com.example.musicapplication.buttons.CustomButton1;
+import com.example.musicapplication.trainings.IntervalsActivity;
+import com.example.musicapplication.trainings.NinthChordsActivity;
+import com.example.musicapplication.trainings.SeventhChordsActivity;
+import com.example.musicapplication.trainings.TriadsActivity;
 import com.google.firebase.auth.FirebaseAuth;
 import com.google.firebase.auth.FirebaseUser;
 import com.google.firebase.firestore.DocumentReference;
@@ -18,10 +27,10 @@ import com.google.firebase.firestore.FirebaseFirestore;
 public class MainActivity extends AppCompatActivity {
     private static final int PROFILE_REQUEST_CODE = 1001;
 
-    private TextView tvWelcome, tvProgress, tvTotalExercises, tvAccuracy;
+    private TextView tvWelcome;
     private ProgressBar progressBar;
     private ImageButton btnProfile;
-    private CustomButt1 cardIntervals, cardTriads, cardSeventhChords, cardNinthChords;
+    private CustomButton1 cardIntervals, cardTriads, cardSeventhChords, cardNinthChords;
 
     private FirebaseAuth mAuth;
     private FirebaseFirestore db;
@@ -79,9 +88,6 @@ public class MainActivity extends AppCompatActivity {
 
     private void findViews() {
         tvWelcome = findViewById(R.id.tvWelcome);
-        tvProgress = findViewById(R.id.tvProgress);
-        tvTotalExercises = findViewById(R.id.tvTotalExercises);
-        tvAccuracy = findViewById(R.id.tvAccuracy);
         btnProfile = findViewById(R.id.btnProfile);
         cardIntervals = findViewById(R.id.cardIntervals);
         cardTriads = findViewById(R.id.cardTriads);
@@ -163,29 +169,15 @@ public class MainActivity extends AppCompatActivity {
     private void updateUIWithUserData(User user) {
         String username = user.getUsername();
         if (username == null || username.isEmpty()) {
-            // Если имя не установлено, используем email
+
             String email = sessionManager.getUserEmail();
-            if (email != null && email.contains("@")) {
-                username = email.split("@")[0];
-            } else {
+            if (email != null) {
                 username = "Пользователь";
             }
         }
 
         if (tvWelcome != null) {
             tvWelcome.setText("Добро пожаловать, " + username + "!");
-        }
-        if (tvProgress != null) {
-            tvProgress.setText(user.getProgress() + "%");
-        }
-        if (tvAccuracy != null) {
-            tvAccuracy.setText(user.getAccuracy() + "%");
-        }
-        if (progressBar != null) {
-            progressBar.setProgress(user.getProgress());
-        }
-        if (tvTotalExercises != null) {
-            tvTotalExercises.setText(String.valueOf(user.getTotalExercises()));
         }
     }
 
@@ -199,18 +191,6 @@ public class MainActivity extends AppCompatActivity {
 
         if (tvWelcome != null) {
             tvWelcome.setText("Добро пожаловать, " + username + "!");
-        }
-        if (tvProgress != null) {
-            tvProgress.setText("0%");
-        }
-        if (tvAccuracy != null) {
-            tvAccuracy.setText("0%");
-        }
-        if (progressBar != null) {
-            progressBar.setProgress(0);
-        }
-        if (tvTotalExercises != null) {
-            tvTotalExercises.setText("0");
         }
     }
 }

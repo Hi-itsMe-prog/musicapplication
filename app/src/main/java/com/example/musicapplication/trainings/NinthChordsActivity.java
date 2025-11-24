@@ -1,6 +1,9 @@
-package com.example.musicapplication;
+package com.example.musicapplication.trainings;
 
 import android.os.Bundle;
+
+import com.example.musicapplication.R;
+
 import java.util.*;
 
 public class NinthChordsActivity extends BaseTrainingActivity {
@@ -162,16 +165,28 @@ public class NinthChordsActivity extends BaseTrainingActivity {
 
         // Название нонаккорда
         switch (chordType) {
-            case "major9": chordName = "большой мажорный"; break;
-            case "minor9": chordName = "малый минорный"; break;
-            case "dominant9": chordName = "доминантовый"; break;
+            case "major9":
+                chordName = "большой мажорный";
+                break;
+            case "minor9":
+                chordName = "малый минорный";
+                break;
+            case "dominant9":
+                chordName = "доминантовый";
+                break;
         }
 
         // Название обращения
         switch (inversionType) {
-            case "root": inversionName = "нонаккорд"; break;
-            case "first": inversionName = "нонаккорд (1 обращение)"; break;
-            case "second": inversionName = "нонаккорд (2 обращение)"; break;
+            case "root":
+                inversionName = "нонаккорд";
+                break;
+            case "first":
+                inversionName = "нонаккорд (1 обращение)";
+                break;
+            case "second":
+                inversionName = "нонаккорд (2 обращение)";
+                break;
         }
 
         return chordName + " " + inversionName;
@@ -200,10 +215,4 @@ public class NinthChordsActivity extends BaseTrainingActivity {
         }
     }
 
-    // Старый метод для обратной совместимости
-    @Override
-    protected String[] getChordNotesWithCorrectVoicing(String rootNote, String chordType) {
-        // Для простоты используем только основное положение
-        return getNinthChordRootPosition(rootNote, "major9");
-    }
 }

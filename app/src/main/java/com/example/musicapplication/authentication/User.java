@@ -1,4 +1,4 @@
-package com.example.musicapplication;
+package com.example.musicapplication.authentication;
 
 public class User {
     private String userId;
@@ -7,8 +7,6 @@ public class User {
     private int progress;
     private int totalExercises;
     private int accuracy;
-    private long totalPracticeTime; // в минутах
-    private int totalScore;
 
     // Обязательный пустой конструктор для Firebase
     public User() {
@@ -21,8 +19,7 @@ public class User {
         this.progress = progress;
         this.totalExercises = totalExercises;
         this.accuracy = accuracy;
-        this.totalPracticeTime = 0;
-        this.totalScore = 0;
+        
     }
 
     // Геттеры и сеттеры
@@ -35,18 +32,6 @@ public class User {
     public String getEmail() { return email; }
     public void setEmail(String email) { this.email = email; }
 
-    public int getProgress() { return progress; }
-    public void setProgress(int progress) { this.progress = progress; }
 
-    public int getTotalExercises() { return totalExercises; }
-    public void setTotalExercises(int totalExercises) { this.totalExercises = totalExercises; }
 
-    public int getAccuracy() { return accuracy; }
-    public void setAccuracy(int accuracy) { this.accuracy = accuracy; }
-
-    public long getTotalPracticeTime() { return totalPracticeTime; }
-    public void setTotalPracticeTime(long totalPracticeTime) { this.totalPracticeTime = totalPracticeTime; }
-
-    public int getTotalScore() { return totalScore; }
-    public void setTotalScore(int totalScore) { this.totalScore = totalScore; }
 }

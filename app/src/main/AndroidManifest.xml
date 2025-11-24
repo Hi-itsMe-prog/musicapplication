@@ -13,28 +13,28 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Musicapplication">
         <activity
-            android:name=".NinthChordsActivity"
+            android:name=".trainings.NinthChordsActivity"
             android:exported="false" />
         <activity
-            android:name=".SeventhChordsActivity"
+            android:name=".trainings.SeventhChordsActivity"
             android:exported="false" />
         <activity
-            android:name=".TriadsActivity"
+            android:name=".trainings.TriadsActivity"
             android:exported="false" />
         <activity
-            android:name=".ResultsActivity"
+            android:name=".trainings.ResultsActivity"
             android:exported="false" />
         <activity
-            android:name=".BaseTrainingActivity"
+            android:name=".trainings.BaseTrainingActivity"
             android:exported="false" />
         <activity
-            android:name=".IntervalsActivity"
+            android:name=".trainings.IntervalsActivity"
             android:exported="false" />
         <activity
-            android:name=".ProfileActivity"
+            android:name=".authentication.ProfileActivity"
             android:exported="false" />
         <activity
-            android:name=".AuthActivity"
+            android:name=".authentication.AuthActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -45,6 +45,7 @@
         <activity
             android:name=".MainActivity"
             android:exported="false" />
+
     </application>
 
 </manifest>

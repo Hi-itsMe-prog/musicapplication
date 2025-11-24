@@ -34,8 +34,8 @@
                     android:background="?attr/selectableItemBackgroundBorderless"
                     android:src="@drawable/back_button"
                     android:contentDescription="@string/back_button"
-                    android:tint="#3F51B5"
-                    android:layout_marginEnd="16dp" />
+                    android:layout_marginEnd="16dp"
+                    app:tint="#3F51B5" />
 
                 <TextView
                     android:layout_width="0dp"
@@ -86,8 +86,8 @@
                         android:layout_width="24dp"
                         android:layout_height="24dp"
                         android:src="@android:drawable/ic_menu_my_calendar"
-                        android:tint="#3F51B5"
-                        android:layout_marginEnd="12dp" />
+                        android:layout_marginEnd="12dp"
+                        app:tint="#3F51B5" />
 
                     <TextView
                         android:id="@+id/tvUserName"
@@ -111,8 +111,8 @@
                         android:layout_width="24dp"
                         android:layout_height="24dp"
                         android:src="@android:drawable/ic_dialog_email"
-                        android:tint="#3F51B5"
-                        android:layout_marginEnd="12dp" />
+                        android:layout_marginEnd="12dp"
+                        app:tint="#3F51B5" />
 
                     <TextView
                         android:id="@+id/tvUserEmail"
@@ -135,50 +135,7 @@
             android:layout_marginBottom="16dp"
             app:cardCornerRadius="12dp"
             app:cardElevation="2dp"
-            app:cardBackgroundColor="@android:color/white">
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="20dp">
-
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginBottom="16dp"
-                    android:text="Статистика"
-                    android:textColor="#3F51B5"
-                    android:textSize="16sp"
-                    android:textStyle="bold" />
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="horizontal"
-                    android:layout_marginBottom="12px">
-
-                    <TextView
-                        android:id="@+id/tvTotalScore"
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:text="Общий счёт: 0"
-                        android:textSize="14sp" />
-
-                    <TextView
-                        android:id="@+id/tvTotalTime"
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:text="Общее время: 0 мин"
-                        android:textSize="14sp" />
-
-                </LinearLayout>
-
-            </LinearLayout>
-
-        </com.google.android.material.card.MaterialCardView>
+            app:cardBackgroundColor="@android:color/white"/>
 
         <!-- Кнопка выхода -->
         <com.google.android.material.button.MaterialButton
@@ -195,18 +152,6 @@
             android:elevation="2dp" />
 
         <!-- Кнопка удаления аккаунта -->
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnDeleteAccount"
-            android:layout_width="match_parent"
-            android:layout_height="48dp"
-            android:text="Удалить аккаунт"
-            android:textSize="16sp"
-            android:textStyle="bold"
-            android:backgroundTint="#F44336"
-            android:textColor="@android:color/white"
-            android:layout_marginTop="8dp"
-            app:cornerRadius="8dp"
-            android:elevation="2dp" />
 
     </LinearLayout>
 

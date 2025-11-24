@@ -38,10 +38,6 @@
     <string name="debug_card_null">=== %s card is NULL ===</string>
 
     <string name="card_exercises_title">Упражнения</string>
-    <string name="card_dictionary_title">Словарь</string>
-
-    <string name="card_exercises_description">Тренируйте интервалы, аккорды и многое другое</string>
-    <string name="card_dictionary_description">Изучайте музыкальные термины и определения</string>
 
     <string name="back_button"></string>
 </resources>

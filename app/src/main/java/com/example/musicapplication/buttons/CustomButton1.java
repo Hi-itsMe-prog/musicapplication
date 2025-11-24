@@ -1,4 +1,4 @@
-package com.example.musicapplication;
+package com.example.musicapplication.buttons;
 
 import android.content.Context;
 import android.content.res.TypedArray;
@@ -8,20 +8,22 @@ import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 
-public class CustomButt1 extends LinearLayout {
+import com.example.musicapplication.R;
+
+public class CustomButton1 extends LinearLayout {
 
     private ImageView iconView;
     private TextView titleView;
 
-    public CustomButt1(Context context) {
+    public CustomButton1(Context context) {
         this(context, null);
     }
 
-    public CustomButt1(Context context, AttributeSet attrs) {
+    public CustomButton1(Context context, AttributeSet attrs) {
         this(context, attrs, 0);
     }
 
-    public CustomButt1(Context context, AttributeSet attrs, int defStyleAttr) {
+    public CustomButton1(Context context, AttributeSet attrs, int defStyleAttr) {
         super(context, attrs, defStyleAttr);
         init(context, attrs, defStyleAttr);
     }
